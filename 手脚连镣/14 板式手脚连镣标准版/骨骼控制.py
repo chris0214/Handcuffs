@@ -9,5 +9,7 @@ try:
     sys.dont_write_bytecode=True
     from 板式手脚连镣标准版链长工具 import 面板
     面板.register()
+    from 板式手脚连镣标准版链长工具 import contact
+    contact.register()
 finally:
     sys.dont_write_bytecode=previous

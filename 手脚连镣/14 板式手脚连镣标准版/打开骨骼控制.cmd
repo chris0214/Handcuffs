@@ -15,7 +15,7 @@ if /i "%~1"=="--check" goto test
 start "" "%APP%" --disable-autoexec "%MODEL%" --python "%PANEL%"
 exit /b %errorlevel%
 :test
-"%APP%" -b -t 4 --factory-startup --disable-autoexec --python-exit-code 1 "%MODEL%" --python "%PANEL%" --python-expr "import bpy; assert bpy.context.mode=='POSE'; assert bpy.types.LINKED_PT_pose.poll(bpy.context); print('PANEL_OK',bpy.context.scene.name)"
+"%APP%" -b -t 4 --factory-startup --disable-autoexec --python-exit-code 1 "%MODEL%" --python "%PANEL%" --python-expr "import bpy; assert bpy.context.mode=='POSE'; assert bpy.types.LINKED_PT_pose.poll(bpy.context); assert bpy.types.CONTACT_PT_bake.poll(bpy.context);print('PANEL_OK',bpy.context.scene.name)"
 exit /b %errorlevel%
 :missing
 echo 请先完整解压，确认本机已安装 Blender。也可直接打开工程，在文本编辑器中运行内置控制面板。

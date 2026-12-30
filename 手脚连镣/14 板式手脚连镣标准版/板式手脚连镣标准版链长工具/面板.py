@@ -55,7 +55,7 @@ def change(rig,net):
         camera.location=Vector(target)+camera.rotation_euler.to_matrix()@Vector((0,0,2.8 if h<2 else 1.64))
         camera.data.ortho_scale=size
         floor=scene.objects.get('反光底板')
-        if floor:floor.location.z=min(.011,np.min(net.P[:,2])*.001-.085)
+        if floor and '已烘焙' not in scene:floor.location.z=min(.011,np.min(net.P[:,2])*.001-.085)
     rig.update_tag();line.update_tag()
     bpy.context.scene.frame_set(1)
     bpy.context.view_layer.update()
@@ -76,6 +76,8 @@ class LINKED_OT_set(bpy.types.Operator):
             bpy.ops.object.mode_set(mode='POSE')
         ctrls=['ROOT']+ns+[jaw(k) for k in ns]
         if cmd in ['length','keep','default','short','long','legacy']:
+            if context.scene.get("已烘焙",False):
+                self.report({'WARNING'},'请先在接触物理中清除烘焙');return {'CANCELLED'}
             if cmd=='default':rig['脚间长度'],rig['连接链长']=DEFAULTS[h]
             if cmd in ('short','long'):
                 rig['脚间长度']=([405,280,333,413] if cmd=='short' else [750,636,735,821])[h]

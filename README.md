@@ -6,9 +6,15 @@
 
 17 rigged Blender props for posing and keyframe animation. The hinged cuffs fold 180°, and selected models have adjustable chain lengths.
 
-[下载合集 / Download ZIP](https://github.com/chris0214/Handcuffs/archive/refs/heads/main.zip) · [全部预览 / All previews](展示图/collection.jpg)
+[下载合集 / Download ZIP](https://github.com/chris0214/Handcuffs/archive/refs/heads/physics/14-walk.zip) · [全部预览 / All previews](展示图/collection.jpg)
 
 [手铐 / Handcuffs × 7](手铐/) · [脚镣 / Leg irons × 5](脚镣/) · [手脚连镣 / Linked sets × 5](手脚连镣/)
+
+## 14 号行走碰撞试用版 / Walking contact demo
+
+此分支仅更新 [14 号](手脚连镣/14%20板式手脚连镣标准版/)。打开工程按空格，直接回放 151 帧行走动作。包含道具和碰撞替身，不含角色。换动作时请按同目录的《骨骼操作说明》替换四个佩戴目标的动画和六个附加碰撞体，再重新烘焙。只计算简化的肢体和水平地面，服装与场景网格不会自动参与。
+
+This branch updates #14 only. Open the file and press Space for a 151-frame walk. The scene includes the prop and proxy guides, with no character assets. Replace the four guide tracks and six extra colliders before rebaking. Contact uses capsules and a level floor. Clothing and arbitrary scene meshes are not detected automatically.
 
 ## 快速开始 / Quick start
 
@@ -47,7 +53,7 @@ Extract the full archive and open `模型一览.html` to browse. Open a `.blend`
 
 | 款式 | 推荐先打开 | 选用提示 |
 | --- | --- | --- |
-| [14 板式手脚连镣标准版](%E6%89%8B%E8%84%9A%E8%BF%9E%E9%95%A3/14%20%E6%9D%BF%E5%BC%8F%E6%89%8B%E8%84%9A%E8%BF%9E%E9%95%A3%E6%A0%87%E5%87%86%E7%89%88/) | `板式手脚连镣标准版.blend` | 板式铐体，标准中链。可调整两段链长。 |
+| [14 板式手脚连镣标准版](%E6%89%8B%E8%84%9A%E8%BF%9E%E9%95%A3/14%20%E6%9D%BF%E5%BC%8F%E6%89%8B%E8%84%9A%E8%BF%9E%E9%95%A3%E6%A0%87%E5%87%86%E7%89%88/) | `板式手脚连镣标准版.blend` | 行走碰撞演示，可调整两段链长。 |
 | [15 板式手脚连镣细中链版](%E6%89%8B%E8%84%9A%E8%BF%9E%E9%95%A3/15%20%E6%9D%BF%E5%BC%8F%E6%89%8B%E8%84%9A%E8%BF%9E%E9%95%A3%E7%BB%86%E4%B8%AD%E9%93%BE%E7%89%88/) | `板式手脚连镣细中链版.blend` | 板式铐体，细中链。可调整两段链长。 |
 | [16 筒式手脚连镣标准版](%E6%89%8B%E8%84%9A%E8%BF%9E%E9%95%A3/16%20%E7%AD%92%E5%BC%8F%E6%89%8B%E8%84%9A%E8%BF%9E%E9%95%A3%E6%A0%87%E5%87%86%E7%89%88/) | `筒式手脚连镣标准版.blend` | 筒式锁座，标准中链。可调整两段链长。 |
 | [17 筒式手脚连镣细中链版](%E6%89%8B%E8%84%9A%E8%BF%9E%E9%95%A3/17%20%E7%AD%92%E5%BC%8F%E6%89%8B%E8%84%9A%E8%BF%9E%E9%95%A3%E7%BB%86%E4%B8%AD%E9%93%BE%E7%89%88/) | `筒式手脚连镣细中链版.blend` | 筒式锁座，细中链。可调整两段链长。 |
